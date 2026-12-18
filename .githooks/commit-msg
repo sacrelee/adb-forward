@@ -1,0 +1,19 @@
+#!/usr/bin/env python3
+"""Reject non-English scripts in commit subjects and bodies."""
+import re
+import subprocess
+import sys
+import unicodedata
+
+with open(sys.argv[1], "rb") as source:
+    message = subprocess.check_output(
+        ["git", "stripspace", "--strip-comments"], stdin=source
+    ).decode("utf-8")
+
+subject = message.partition("\n")[0]
+summary = re.sub(r"^[a-z]+(?:\([^)]*\))?!?:\s*", "", subject)
+if not re.search("[a-zA-Z]", summary):
+    sys.exit("Write a descriptive commit subject in English.")
+for number, line in enumerate(message.splitlines(), 1):
+    if any(c.isalpha() and "LATIN" not in unicodedata.name(c, "") for c in line):
+        sys.exit(f"Line {number}: use English in the commit subject and body.")
