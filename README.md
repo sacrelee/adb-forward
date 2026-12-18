@@ -13,7 +13,7 @@
 
 [macOS](./macos/README.md) · [Android](./android/README.md)
 
-**适配车机** · 领克 05 · 820A · 753 系统 · Android 9
+**实测车机** · 领克 05 · 820A · 753 系统 · Android 9
 
 <p align="center">
   <a href="./docs/screenshots/macos.png"><img src="./docs/screenshots/macos.png" width="37%" alt="macOS 菜单栏面板，SSH 正在转发到端口 35555"></a>
@@ -23,6 +23,11 @@
 <sub>示例数据 · macOS 菜单栏与 Android 9 模拟器 · 点击图片查看原图</sub>
 
 </div>
+
+> [!IMPORTANT]
+> **平台版的 ADB 开启功能仅在领克 05（820A，753 系统，Android 9）上验证过。** 在应用内开启 USB 调试或网络调试需要与固件匹配的平台签名和系统权限。其他车型或系统版本尚未验证。
+>
+> **普通版和 macOS 客户端只能转发已有的 ADB 连接。** 请先通过设备支持的方式开启网络调试。如果车机厂商限制了 ADB，安装普通版无法解除该限制。
 
 ## 选择客户端
 

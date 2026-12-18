@@ -13,7 +13,7 @@ Reach an Android device from your SSH server over a reverse tunnel.
 
 [macOS](./macos/README.en.md) · [Android](./android/README.en.md)
 
-**Supported head unit** · Lynk & Co 05 · 820A · system version 753 · Android 9
+**Tested head unit** · Lynk & Co 05 · 820A · system version 753 · Android 9
 
 <p align="center">
   <a href="./docs/screenshots/macos.png"><img src="./docs/screenshots/macos.png" width="37%" alt="macOS menu bar panel showing an active SSH tunnel on port 35555"></a>
@@ -23,6 +23,11 @@ Reach an Android device from your SSH server over a reverse tunnel.
 <sub>Demo data · macOS menu bar and Android 9 emulator · Click an image to enlarge</sub>
 
 </div>
+
+> [!IMPORTANT]
+> **The platform build's ADB controls have been tested only on the Lynk & Co 05 (820A, system version 753, Android 9).** Enabling USB or network debugging in the app requires a matching platform signature and system privileges. Other vehicles and firmware versions are unverified.
+>
+> **The standard Android build and the macOS client require network debugging to be enabled on the target device.** Use a method supported by the device. Installing the standard app cannot bypass manufacturer restrictions on ADB.
 
 ## Choose a client
 

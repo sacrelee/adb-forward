@@ -2,9 +2,12 @@
 
 [![简体中文](https://img.shields.io/badge/%E6%96%87%E6%A1%A3-%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-57606A?style=flat-square)](./README.md) [![English](https://img.shields.io/badge/Docs-English-0969DA?style=flat-square)](./README.en.md) · [ADB Forward](../README.en.md)
 
-**Supported head unit** · Lynk & Co 05 · 820A · system version 753 · Android 9 · ARM64 · 1920 × 1080
+**Tested head unit** · Lynk & Co 05 · 820A · system version 753 · Android 9 · ARM64 · 1920 × 1080
 
-The forwarding path has been tested on this configuration with network debugging enabled manually. Compatibility with other vehicles and firmware versions is unverified.
+> [!IMPORTANT]
+> **The platform build's ADB controls have been tested only on the Lynk & Co 05 (820A, system version 753, Android 9).** Enabling USB or network debugging in the app requires a matching platform signature and system privileges. Other vehicles and firmware versions are unverified.
+>
+> **The standard Android build and the macOS client require network debugging to be enabled on the target device.** Use a method supported by the device. Installing the standard app cannot bypass manufacturer restrictions on ADB.
 
 The app forwards the device's local TCP port 5555 to a loopback port on an SSH server, defaulting to 5678. An in-app WireGuard connection reaches the SSH server directly from the device. No Mac is required for forwarding.
 

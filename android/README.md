@@ -2,9 +2,12 @@
 
 [![简体中文](https://img.shields.io/badge/%E6%96%87%E6%A1%A3-%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-0969DA?style=flat-square)](./README.md) [![English](https://img.shields.io/badge/Docs-English-57606A?style=flat-square)](./README.en.md) · [ADB Forward](../README.md)
 
-**适配车机** · 领克 05 · 820A · 753 系统 · Android 9 · ARM64 · 1920 × 1080
+**实测车机** · 领克 05 · 820A · 753 系统 · Android 9 · ARM64 · 1920 × 1080
 
-上述配置已在实车上验证转发链路，网络调试需手动开启。其他车型和系统版本尚未验证。
+> [!IMPORTANT]
+> **平台版的 ADB 开启功能仅在领克 05（820A，753 系统，Android 9）上验证过。** 在应用内开启 USB 调试或网络调试需要与固件匹配的平台签名和系统权限。其他车型或系统版本尚未验证。
+>
+> **普通版和 macOS 客户端只能转发已有的 ADB 连接。** 请先通过设备支持的方式开启网络调试。如果车机厂商限制了 ADB，安装普通版无法解除该限制。
 
 应用把设备本机的 TCP 5555 转发到 SSH 服务器的回环地址，默认端口 5678。设备通过应用内 WireGuard 连接服务器，不需要 Mac 在旁边转发。
 
