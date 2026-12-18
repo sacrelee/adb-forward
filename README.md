@@ -13,6 +13,15 @@
 
 [macOS](./macos/README.md) · [Android](./android/README.md)
 
+**适配车机** · 领克 05 · 820A · 753 系统 · Android 9
+
+<p align="center">
+  <a href="./docs/screenshots/macos.png"><img src="./docs/screenshots/macos.png" width="37%" alt="macOS 菜单栏面板，SSH 正在转发到端口 35555"></a>
+  <a href="./docs/screenshots/android.png"><img src="./docs/screenshots/android.png" width="58%" alt="Android 车机横屏界面，WireGuard 与 SSH 正在转发到端口 5678"></a>
+</p>
+
+<sub>示例数据 · macOS 菜单栏与 Android 9 模拟器 · 点击图片查看原图</sub>
+
 </div>
 
 ## 选择客户端
@@ -22,7 +31,7 @@
 | | [macOS 菜单栏](./macos/README.md) | [Android 车机](./android/README.md) |
 | --- | --- | --- |
 | 适合场景 | Mac 能访问设备的 ADB 地址 | 车机有自己的网络，能连接 WireGuard 网关 |
-| 运行环境 | macOS 14+，按本机架构构建 | Android 9+，ARM64 横屏 |
+| 运行环境 | macOS 14+，按本机架构构建 | 领克 05 · 820A · 753 系统 · Android 9（ARM64） |
 | 连接方式 | 系统 OpenSSH | 应用内 WireGuard 和 SSH |
 | 远端默认监听 | `127.0.0.1:35555` | `127.0.0.1:5678` |
 | ADB 目标 | 自定义地址，默认端口 5555 | 设备本机 `127.0.0.1:5555` |

@@ -4,6 +4,12 @@
 
 macOS 14 及以上的菜单栏应用，使用系统 OpenSSH 的反向端口转发。需要安装 Xcode Command Line Tools 才能在本机构建。
 
+<p align="center">
+  <a href="../docs/screenshots/macos.png"><img src="../docs/screenshots/macos.png" width="402" alt="macOS 菜单栏面板，SSH 正在转发到端口 35555"></a>
+</p>
+
+<p align="center"><em>菜单栏面板使用示例地址，已开启断线自动重连。</em></p>
+
 在本目录运行以下命令。
 
 ```sh

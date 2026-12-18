@@ -2,7 +2,15 @@
 
 [![简体中文](https://img.shields.io/badge/%E6%96%87%E6%A1%A3-%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-0969DA?style=flat-square)](./README.md) [![English](https://img.shields.io/badge/Docs-English-57606A?style=flat-square)](./README.en.md) · [ADB Forward](../README.md)
 
-适用于 Android 9 及以上的 ARM64 设备，界面按横屏设计。应用把设备本机的 TCP 5555 转发到 SSH 服务器的回环地址，默认端口 5678。设备通过应用内 WireGuard 连接服务器，不需要 Mac 在旁边转发。
+**适配车机** · 领克 05 · 820A · 753 系统 · Android 9 · ARM64 · 1920 × 1080
+
+上述配置已在实车上验证转发链路，网络调试需手动开启。其他车型和系统版本尚未验证。
+
+应用把设备本机的 TCP 5555 转发到 SSH 服务器的回环地址，默认端口 5678。设备通过应用内 WireGuard 连接服务器，不需要 Mac 在旁边转发。
+
+[![Android 车机横屏界面，WireGuard 与 SSH 正在转发到端口 5678](../docs/screenshots/android.png)](../docs/screenshots/android.png)
+
+*普通版应用截图，使用 Android 9 横屏模拟器和示例数据。*
 
 ## 选择构建版本
 

@@ -2,7 +2,15 @@
 
 [![简体中文](https://img.shields.io/badge/%E6%96%87%E6%A1%A3-%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-57606A?style=flat-square)](./README.md) [![English](https://img.shields.io/badge/Docs-English-0969DA?style=flat-square)](./README.en.md) · [ADB Forward](../README.en.md)
 
-Designed for Android 9 and later on ARM64 devices with a landscape display. The app forwards the device's local TCP port 5555 to a loopback port on an SSH server, defaulting to 5678. An in-app WireGuard connection reaches the SSH server directly from the device. No Mac is required for forwarding.
+**Supported head unit** · Lynk & Co 05 · 820A · system version 753 · Android 9 · ARM64 · 1920 × 1080
+
+The forwarding path has been tested on this configuration with network debugging enabled manually. Compatibility with other vehicles and firmware versions is unverified.
+
+The app forwards the device's local TCP port 5555 to a loopback port on an SSH server, defaulting to 5678. An in-app WireGuard connection reaches the SSH server directly from the device. No Mac is required for forwarding.
+
+[![Android head unit showing WireGuard and SSH forwarding on port 5678](../docs/screenshots/android.png)](../docs/screenshots/android.png)
+
+*Standard build in the Android 9 emulator with demo data. The head unit was tested separately.*
 
 ## Choose a build
 

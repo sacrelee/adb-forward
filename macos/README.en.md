@@ -4,6 +4,12 @@
 
 A menu bar app for macOS 14 and later. It uses the system OpenSSH client to route a remote port to an ADB host reachable from your Mac. The interface is in Chinese.
 
+<p align="center">
+  <a href="../docs/screenshots/macos.png"><img src="../docs/screenshots/macos.png" width="402" alt="macOS menu bar panel showing an active SSH tunnel on port 35555"></a>
+</p>
+
+<p align="center"><em>The menu bar panel with demo data and automatic reconnection enabled.</em></p>
+
 ## Build and run
 
 Install Xcode Command Line Tools and run these commands from the `macos` directory.

@@ -13,6 +13,15 @@ Reach an Android device from your SSH server over a reverse tunnel.
 
 [macOS](./macos/README.en.md) · [Android](./android/README.en.md)
 
+**Supported head unit** · Lynk & Co 05 · 820A · system version 753 · Android 9
+
+<p align="center">
+  <a href="./docs/screenshots/macos.png"><img src="./docs/screenshots/macos.png" width="37%" alt="macOS menu bar panel showing an active SSH tunnel on port 35555"></a>
+  <a href="./docs/screenshots/android.png"><img src="./docs/screenshots/android.png" width="58%" alt="Android head unit showing WireGuard and SSH forwarding on port 5678"></a>
+</p>
+
+<sub>Demo data · macOS menu bar and Android 9 emulator · Click an image to enlarge</sub>
+
 </div>
 
 ## Choose a client
@@ -22,7 +31,7 @@ Both clients open an outbound connection to an SSH server. Run ADB on that serve
 | | [macOS menu bar](./macos/README.en.md) | [Android head unit](./android/README.en.md) |
 | --- | --- | --- |
 | Use when | A Mac can reach the device over ADB | The head unit has its own network and can reach a WireGuard gateway |
-| Runtime | macOS 14+, built for the host architecture | Android 9+, ARM64, landscape |
+| Runtime | macOS 14+, built for the host architecture | Lynk & Co 05 · 820A · 753 · Android 9 (ARM64) |
 | Transport | System OpenSSH | In-app WireGuard and SSH |
 | Default server listener | `127.0.0.1:35555` | `127.0.0.1:5678` |
 | ADB target | Configurable host, port 5555 by default | On-device `127.0.0.1:5555` |
